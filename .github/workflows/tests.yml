@@ -40,7 +40,7 @@ jobs:
           $d = Join-Path $env:RUNNER_TEMP "silero-vad"
           New-Item -ItemType Directory -Force $d | Out-Null
           foreach ($f in "silero_vad.onnx", "config.json") {
-            Invoke-WebRequest "https://github.com/sudo-csmith/leetsay-models/releases/download/silero-vad-v6.2.3/$f" -OutFile (Join-Path $d $f)
+            Invoke-WebRequest "https://github.com/sudoleet/leetsay-models/releases/download/silero-vad-v6.2.3/$f" -OutFile (Join-Path $d $f)
           }
           "LEETSAY_HELPER_DIR=$d" >> $env:GITHUB_ENV
 

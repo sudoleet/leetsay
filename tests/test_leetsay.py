@@ -348,7 +348,7 @@ class TestLogPrivacy(unittest.TestCase):
 class TestUpdateCheck(unittest.TestCase):
     """The installer link offered by "Check for app updates", from fake
     release replies as GitHub sends them."""
-    REPO = "https://github.com/sudo-csmith/leetsay/releases/download/"
+    REPO = "https://github.com/sudoleet/leetsay/releases/download/"
 
     def offered(self, assets):
         return ls.pick_installer(assets) if ls.safe_release_link(
@@ -376,11 +376,11 @@ class TestUpdateCheck(unittest.TestCase):
     def test_links_elsewhere_refused(self):
         for link in ("https://example.com/leetsay-setup.exe",
                      "https://github.com/someone-else/leetsay/releases/download/v1/leetsay-setup.exe",
-                     "http://github.com/sudo-csmith/leetsay/releases/download/v1/leetsay-setup.exe",
+                     "http://github.com/sudoleet/leetsay/releases/download/v1/leetsay-setup.exe",
                      self.REPO + "../../../evil/leetsay-setup.exe",
                      self.REPO + "v1/%2e%2e/leetsay-setup.exe",
                      self.REPO + "v1/leetsay-setup.exe?x=1",
-                     "https://github.com@example.com/sudo-csmith/leetsay/releases/download/v1/leetsay-setup.exe"):
+                     "https://github.com@example.com/sudoleet/leetsay/releases/download/v1/leetsay-setup.exe"):
             self.assertEqual(self.offered([self.asset("leetsay-setup.exe", link)]), "", link)
 
     def test_nothing_suitable(self):

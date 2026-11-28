@@ -1,5 +1,5 @@
 """
-leetsay.pyw - local dictation for Windows, using NVIDIA's Parakeet model.
+leetsay.pyw - offline dictation for Windows, using NVIDIA's Parakeet model.
 
 No statistics, no history, no account. Just:
   1. Hold the hotkey   -> a small pop-up appears at the bottom of the screen
@@ -37,7 +37,7 @@ if not FROZEN:   # (the installed program carries its own libraries, nothing els
     sys.path[:] = [entry for entry in sys.path
                    if entry and os.path.normcase(os.path.abspath(entry)) != _SCRIPT_DIR]
 
-APP_REPO = "sudo-csmith/leetsay"                 # where new versions are published
+APP_REPO = "sudoleet/leetsay"                 # where new versions are published
 
 # numpy's maths library reserves a buffer for every CPU thread as it loads
 # (about 490 MB on a 16-thread PC) although leetsay's audio maths is small and
@@ -539,7 +539,7 @@ if _config.get("model") in [entry[0] for entry in MODELS]:
 
 # Where the speech models come from: this project's own model releases on
 # github.com, converted in the open from NVIDIA's originals (see CREDITS.md).
-MODELS_REPO = "sudo-csmith/leetsay-models"
+MODELS_REPO = "sudoleet/leetsay-models"
 MODELS_PAGE = "https://github.com/%s/releases" % MODELS_REPO
 # Every file of every model, with its exact size and SHA-256 fingerprint. A file
 # is used only if it matches, wherever it came from: a changed, damaged or
@@ -13210,7 +13210,7 @@ def show_about(dictation):
     lines = [
         "%s %s" % (APP_TITLE, VERSION),
         "",
-        "Local dictation for Windows. Speech is recognised on this PC by "
+        "Offline dictation for Windows. Speech is recognised on this PC by "
         "NVIDIA's Parakeet model; %s is designed not to save your audio or "
         "send it anywhere." % APP_TITLE,
         "",
@@ -13240,7 +13240,8 @@ def show_about(dictation):
         "Windows: Qt 6 and PySide6 by The Qt Company and contributors, LGPL-3.0."
         % ("v3" if MODEL.endswith("v3") else "v2", MODELS_REPO),
         "",
-        "Open-source software under the MIT licence, provided as is, without any "
+        "© 2026 Ninth Lantern LLC. Open-source software under the MIT licence, "
+        "provided as is, without any "
         "warranty. Speech recognition makes mistakes, and can add words that "
         "were never said: check the text before you send it, and do not rely "
         "on it where a wrong word could cause harm. You are responsible for "

@@ -1,26 +1,38 @@
+<h1 align="center">leetsay</h1>
+
 <p align="center">
-  <a href="https://github.com/sudo-csmith/leetsay/releases"><img src="assets/leetsay-hero-windows.webp" width="100%" alt="Illustration: hold Ctrl and Space, speak, let go, and the words are typed into a text window."></a>
+  <b>Hold a key, speak, let go. Your words are typed into whatever program you are using.</b><br>
+  Offline dictation for Windows. Speech is recognised on your own PC.
 </p>
+
 <p align="center">
-  <a href="https://github.com/sudo-csmith/leetsay/releases/latest/download/leetsay-setup.exe"><img
+  <a href="https://github.com/sudoleet/leetsay/releases/latest/download/leetsay-setup.exe"><img
   src="assets/button-download-windows.png" height="64"
   alt="Download for Windows"></a>
-  <a href="https://github.com/sudo-csmith/leetsay-mac"><img
+  <a href="https://github.com/sudoleet/leetsay-mac"><img
   src="assets/button-leetsay-for-mac.png" height="64"
   alt="leetsay for Mac"></a>
+</p>
+
+<!-- THE RECORDING GOES HERE. When the real screen recording is made, it
+     replaces the whole paragraph below (the illustration and its caption). -->
+<p align="center">
+  <a href="https://github.com/sudoleet/leetsay/releases"><img src="assets/leetsay-hero-windows.webp" width="100%" alt="Illustration: hold Ctrl and Space, speak, let go, and the words are typed into a text window."></a>
   <br>
   <sub>Illustration, not a screen recording. The real card follows your
   accent colour and theme.</sub>
 </p>
+<!-- END OF THE PLACE FOR THE RECORDING. -->
 
-Local dictation for Windows. Hold a hotkey, speak, let go: your words are
-typed into whatever program you are using.
+- **Made for talking to AI coding tools**, and just as good for emails, chats and documents.
+- **Private.** No accounts, statistics or tracking. leetsay blocks its own network access.
+- **Free and open source** (MIT), provided as is: please read the [Disclaimer](#disclaimer).
 
-- Talk your prompts into an AI coding tool, or dictate emails, chats and documents.
-- Speech is recognised on your own PC. No accounts, statistics or tracking.
-- Open source, provided as is: please read the [Disclaimer](#disclaimer).
+Try it in your browser first: **[leetsay.com](https://leetsay.com)**.
 
-**[Download for Windows](https://github.com/sudo-csmith/leetsay/releases)** (Windows 10 or 11, 64-bit, a microphone, about 1 GB of free memory and about 900 MB of disk space, including the 660 MB speech model). A Mac version is planned.
+Needs Windows 10 or 11 (64-bit), a microphone, about 1 GB of free memory and about 900 MB
+of disk space, including the 660 MB speech model. On a Mac? Get
+[leetsay for Mac](https://github.com/sudoleet/leetsay-mac).
 
 ## How it works
 
@@ -29,7 +41,7 @@ typed into whatever program you are using.
 - **Speech becomes text on your PC**, using NVIDIA's Parakeet speech model.
   Your audio is never sent anywhere and never saved.
 - **The model is downloaded once** (about 660 MB) from this project's
-  [leetsay-models](https://github.com/sudo-csmith/leetsay-models) page on
+  [leetsay-models](https://github.com/sudoleet/leetsay-models) page on
   github.com, after you agree in a window that says "This application will go
   online". Every file is checked against a fingerprint built into leetsay.
 - **leetsay blocks its own network access** and opens it only for a download
@@ -43,7 +55,7 @@ More in [PRIVACY.md](PRIVACY.md).
 ## Installing
 
 1. Download `leetsay-setup.exe` from the newest
-   [release](https://github.com/sudo-csmith/leetsay/releases) and run it. It
+   [release](https://github.com/sudoleet/leetsay/releases) and run it. It
    installs for your Windows user only; no administrator password needed.
 2. If Edge says the file **isn't commonly downloaded**: **Keep** (or **Show
    more**, then **Keep anyway**).
@@ -130,7 +142,7 @@ and built it with AI coding tools.
   Silero Team or the Python Software Foundation. Their names and trademarks
   are used only to describe what leetsay works with.
 - **Official downloads** are only those on this repository's
-  [Releases](https://github.com/sudo-csmith/leetsay/releases) page.
+  [Releases](https://github.com/sudoleet/leetsay/releases) page.
 - **Name and icon.** The MIT licence covers the code, not the name "leetsay"
   or its icon. Modified copies must use a different name and must not appear
   official.
@@ -149,9 +161,11 @@ from this repository; every release is approved by hand.
 
 ## Licence and credits
 
-MIT licence, see [LICENSE](LICENSE).
+MIT licence, see [LICENSE](LICENSE). Copyright (c) 2026 Ninth Lantern LLC.
 
-Speech model: Parakeet TDT 0.6B (v2 for English, v3 for 25 European languages) by NVIDIA Corporation, under the CC-BY-4.0 licence, converted to ONNX and reduced to 8 bits by this project (github.com/sudo-csmith/leetsay-models). Not reviewed or endorsed by NVIDIA.
+sudoleet is a trade name of Ninth Lantern LLC.
+
+Speech model: Parakeet TDT 0.6B (v2 for English, v3 for 25 European languages) by NVIDIA Corporation, under the CC-BY-4.0 licence, converted to ONNX and reduced to 8 bits by this project (github.com/sudoleet/leetsay-models). Not reviewed or endorsed by NVIDIA.
 
 The models and the libraries leetsay uses are listed, with their licences, in
 [CREDITS.md](CREDITS.md).

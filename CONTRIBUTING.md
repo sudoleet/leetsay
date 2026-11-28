@@ -4,10 +4,10 @@ Thank you for wanting to help with leetsay.
 
 ## What is welcome right now
 
-- **Bug reports:** [open a bug report](https://github.com/sudo-csmith/leetsay/issues/new?template=bug_report.yml).
+- **Bug reports:** [open a bug report](https://github.com/sudoleet/leetsay/issues/new?template=bug_report.yml).
   Say what you did, what you expected and what happened. A pasted log
   helps: it never contains your words or the names of the programs you use.
-- **Ideas:** [suggest something](https://github.com/sudo-csmith/leetsay/issues/new?template=feature_request.yml).
+- **Ideas:** [suggest something](https://github.com/sudoleet/leetsay/issues/new?template=feature_request.yml).
 - **Security problems:** report them privately, never in a public issue. See
   [SECURITY.md](SECURITY.md).
 

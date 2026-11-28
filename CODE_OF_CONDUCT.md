@@ -14,7 +14,7 @@ useful and welcoming:
 ## If something goes wrong
 
 To report a problem with someone's behaviour,
-[open a conduct report](https://github.com/sudo-csmith/leetsay/issues/new?template=conduct_report.yml).
+[open a conduct report](https://github.com/sudoleet/leetsay/issues/new?template=conduct_report.yml).
 It only asks for a private way to talk: please don't put the details in the
 public report.
 

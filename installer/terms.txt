@@ -27,7 +27,7 @@ leetsay is open-source software, provided "as is", without warranty of any kind.
   their own licences (see CREDITS.md). leetsay is not affiliated with,
   endorsed or sponsored by NVIDIA, GitHub, Microsoft, the Qt Company, the
   Silero Team or the Python Software Foundation.
-- Only releases published at github.com/sudo-csmith/leetsay are official.
+- Only releases published at github.com/sudoleet/leetsay are official.
   Copies from anywhere else may have been changed.
 - There is no promise of support, fixes, updates, or that leetsay or its
   speech model downloads stay available. Any version may be withdrawn, for
@@ -45,7 +45,7 @@ By installing leetsay you accept these terms and the licence below.
 
 MIT License
 
-Copyright (c) 2026 sudo-csmith
+Copyright (c) 2026 Ninth Lantern LLC
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
